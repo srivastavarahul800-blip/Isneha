@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Get well soon, Isneha</title>
+<meta name="claude:search" content="A warm, simple get well soon page for Isneha, styled like a prescription pad. It has a recovery meter you fill by tapping gentle doses of comfort, a few kind notes, and a button that sends floating hugs. Soft mint, lavender and sunshine colors.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Bricolage+Grotesque:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9f7f1;--bg2:#ddd3f7;--ink:#2b2145;--paper:#fffdf7;--line:#c9bfe8;--mint:#7fd6b4;--sun:#ffc94a;--rose:#ff7f9d;--muted:#6a5f8a;
+--head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--hand:"Caveat","Segoe Script","Bradley Hand",cursive;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171329;--bg2:#2a2050;--ink:#f1ecff;--paper:#241d3f;--line:#4a3f78;--muted:#b4a8dc}}
+:root[data-theme="dark"]{--bg:#171329;--bg2:#2a2050;--ink:#f1ecff;--paper:#241d3f;--line:#4a3f78;--muted:#b4a8dc}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--head);color:var(--ink);background:var(--bg);background-image:radial-gradient(circle at 15% 0%,var(--bg2),transparent 55%),radial-gradient(circle at 90% 70%,var(--bg2),transparent 50%);min-height:100vh;overflow-x:hidden}
+main{max-width:620px;margin:0 auto;padding:28px 18px 64px}
+.pad{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:6px 6px 22px 22px;padding:36px 22px 24px;box-shadow:8px 8px 0 var(--mint);margin-top:18px}
+.pad::before{content:"";position:absolute;top:-16px;left:50%;width:120px;height:30px;margin-left:-60px;background:var(--sun);border:2px solid var(--ink);border-radius:8px}
+.rx{font-family:var(--hand);font-size:3.2rem;color:var(--rose);line-height:1;margin:0}
+h1{font-size:clamp(2.2rem,9vw,3.3rem);line-height:1.05;margin:.15em 0 .4em;font-weight:800;letter-spacing:-.02em}
+.hand{font-family:var(--hand);font-size:1.7rem;line-height:1.25;margin:.3em 0}
+.sun{position:absolute;right:16px;top:16px;font-size:3rem;animation:bob 3.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(8deg)}}
+.sig{border-top:2px dashed var(--line);margin-top:16px;padding-top:8px;color:var(--muted)}
+h2{font-size:1.6rem;margin:48px 0 6px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 16px}
+.meter{height:32px;border:2px solid var(--ink);border-radius:20px;background:var(--paper);overflow:hidden}
+.fill{height:100%;width:0;background:repeating-linear-gradient(45deg,var(--mint) 0 14px,#a4e6cc 14px 28px);transition:width .6s cubic-bezier(.3,1.4,.5,1)}
+.pct{display:flex;justify-content:space-between;font-weight:700;margin:6px 4px 14px}
+.doses{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dose{font:inherit;font-weight:700;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:30px;padding:12px 8px;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.dose:active,.dose[disabled]{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.dose[disabled]{background:var(--mint);color:#1d1638;cursor:default}
+.dose:focus-visible,.hug:focus-visible,.note:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.say{min-height:3.4rem;text-align:center;margin-top:14px}
+.note{display:block;width:100%;font:inherit;color:var(--ink);text-align:left;background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:18px 18px 16px;cursor:pointer;box-shadow:5px 5px 0 var(--sun);min-height:120px}
+.note .hand{font-size:1.9rem;margin:0}
+.note small{color:var(--muted);display:block;margin-top:10px}
+.end{text-align:center;margin-top:52px}
+.hug{font:inherit;font-weight:800;font-size:1.25rem;background:var(--rose);color:#2b1030;border:2px solid var(--ink);border-radius:40px;padding:16px 30px;cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
+.hug:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+.fl{position:fixed;bottom:0;pointer-events:none;font-size:2rem;animation:up 2.6s ease-out forwards;z-index:9}
+@keyframes up{to{transform:translateY(-95vh) rotate(25deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sun{animation:none}.fl{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<main>
+  <section class="pad">
+    <div class="sun" aria-hidden="true">🌤️</div>
+    <p class="rx">Rx</p>
+    <h1>Get well soon, Isneha</h1>
+    <p class="hand">Take plenty of rest, warm blankets and zero worries.</p>
+    <p class="hand">Do not rush. Your only job right now is to get better.</p>
+    <div class="sig hand">Signed, everyone who cares about you ✍️</div>
+  </section>
+
+  <h2>Your recovery meter</h2>
+  <p class="sub">Tap each dose of comfort and watch it fill.</p>
+  <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><div class="fill" id="fill"></div></div>
+  <div class="pct"><span id="lab">Feeling low</span><span id="pct">0%</span></div>
+  <div class="doses" id="doses"></div>
+  <p class="hand say" id="say" aria-live="polite">Pick a dose to begin.</p>
+
+  <h2>A few kind words</h2>
+  <p class="sub">Tap the card for the next one.</p>
+  <button class="note" id="note" type="button"><p class="hand" id="nt"></p><small id="nc"></small></button>
+
+  <section class="end">
+    <p class="hand">Take all the time you need. We’ll be here, and we can’t wait to see you smiling again.</p>
+    <button class="hug" id="hug" type="button">Send Isneha a hug 🤗</button>
+  </section>
+</main>
+<script>
+var D=[["😴","Sleep","Close your eyes. Your body heals while you rest.","Resting"],["🍲","Warm soup","Something warm and gentle for you.","Nourished"],["😂","A good laugh","Remember the silliest thing that ever happened to you.","Smiling"],["🎬","Favourite movie","Put on something comforting and let the world wait.","Relaxed"],["💜","Big hug","Wrapped up and sent your way.","Loved"]];
+var N=["This is just a pause, not a setback. You’ll be back to yourself soon.","You are allowed to rest without feeling guilty.","Everyone who knows you is thinking of you today.","Be gentle with yourself. You deserve the same care you give others.","Every hour of rest takes you one step closer to feeling great."];
+var n=0,k=0;
+function $(i){return document.getElementById(i)}
+D.forEach(function(d){var b=document.createElement("button");b.className="dose";b.type="button";b.textContent=d[0]+" "+d[1];
+b.onclick=function(){if(b.disabled)return;b.disabled=true;n++;var p=Math.round(n/D.length*100);
+$("fill").style.width=p+"%";$("pct").textContent=p+"%";$("bar").setAttribute("aria-valuenow",p);
+$("lab").textContent=n==D.length?"Fully recharged ⚡":d[3];
+$("say").textContent=n==D.length?"100%! Now keep resting, just to be safe.":d[2];
+fly(d[0],3);if(n==D.length)fly("🎉✨🌈💜",16)};$("doses").appendChild(b)});
+function note(){$("nt").textContent="“"+N[k]+"”";$("nc").textContent=(k+1)+" of "+N.length;k=(k+1)%N.length}
+$("note").onclick=note;note();
+function fly(s,c){var a=Array.from(s);for(var i=0;i<c;i++){var e=document.createElement("div");e.className="fl";
+e.textContent=a[Math.floor(Math.random()*a.length)];e.style.left=(Math.random()*90+3)+"%";
+e.style.animationDelay=(Math.random()*.6)+"s";document.body.appendChild(e);
+setTimeout(function(x){x.remove()}.bind(null,e),3500)}}
+$("hug").onclick=function(){fly("💜🤗💛🌸",22)};
+</script>
+</body>
+</html>
